@@ -1,1 +1,109 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ĀPADĀMITRA | Disaster Rescue Rover</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">✦</span>
+      <div>
+        <h1>ĀPADĀMITRA</h1>
+        <p>DISASTER RESCUE ROVER</p>
+      </div>
+    </div>
+    <span class="status"><span class="dot"></span> DASHBOARD ONLINE</span>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">MISSION CONTROL / OVERVIEW</p>
+        <h2>Rescue operations,<br><span>made smarter.</span></h2>
+        <p class="intro">Monitor your hand-gesture controlled rescue rover from one place.</p>
+      </div>
+      <div class="rover-symbol">🤖</div>
+    </section>
+
+    <section class="notice">
+      <strong>DEMO MODE</strong>
+      <span>This GitHub Pages dashboard currently displays sample data, not live rover readings.</span>
+    </section>
+
+    <section class="section-heading">
+      <div>
+        <p class="eyebrow">LIVE OVERVIEW</p>
+        <h2>Mission dashboard</h2>
+      </div>
+      <span class="updated" id="clock">--:--:--</span>
+    </section>
+
+    <section class="stats">
+      <article class="panel">
+        <p>ROVER STATUS</p>
+        <h3 id="roverStatus">STANDBY</h3>
+        <span class="muted">Sample status</span>
+      </article>
+      <article class="panel">
+        <p>LAST GESTURE</p>
+        <h3 id="gesture">STOP</h3>
+        <span class="muted">Sample command</span>
+      </article>
+      <article class="panel">
+        <p>PATH DETECTION</p>
+        <h3 id="path">CLEAR</h3>
+        <span class="muted">Sample sensor reading</span>
+      </article>
+      <article class="panel">
+        <p>MISSION TIME</p>
+        <h3 id="uptime">00:00</h3>
+        <span class="muted">Demo timer</span>
+      </article>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">ROVER SYSTEM</p>
+            <h2>System health</h2>
+          </div>
+          <span class="tag">DEMO</span>
+        </div>
+        <div class="health-row"><span>ESP32 controller</span><strong>Demo ready</strong></div>
+        <div class="health-row"><span>Gesture control</span><strong>Demo ready</strong></div>
+        <div class="health-row"><span>Obstacle sensor</span><strong>Demo data</strong></div>
+        <div class="health-row"><span>LED indicators</span><strong>Demo data</strong></div>
+        <p class="muted small">These indicators are illustrative until connected to actual hardware.</p>
+      </article>
+
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">MISSION ACTIVITY</p>
+            <h2>Activity log</h2>
+          </div>
+          <span class="tag">SAMPLE</span>
+        </div>
+        <div id="activityLog" class="activity">
+          <p><span>09:00:01</span> Dashboard initialized</p>
+          <p><span>09:00:02</span> Demo mode activated</p>
+          <p><span>09:00:03</span> Rover status: standby</p>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <strong>ĀPADĀMITRA</strong>
+      <p>संकटे सहायः — An ally in times of disaster.</p>
+      <p>Built for innovation, safety and service.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
+
